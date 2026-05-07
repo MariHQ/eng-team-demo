@@ -1,5 +1,6 @@
 ---
 title: Welcome
+slug: /
 description: Eng team handbook, ingested by Mari.
 sidebar_position: 1
 ---
