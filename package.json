@@ -1,0 +1,14 @@
+{
+  "name": "eng-team-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pretend application for the Mari docs pipeline.",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "lint": "echo no-op"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2"
+  }
+}
