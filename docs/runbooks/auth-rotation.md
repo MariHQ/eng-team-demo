@@ -1,12 +1,12 @@
 ---
 title: Auth gateway — certificate rotation
-description: 90-day cadence, Terraform-driven.
+description: 180-day cadence, Terraform-driven.
 sidebar_position: 1
 ---
 
 # Auth gateway — mTLS certificate rotation
 
-The auth gateway uses **mutual TLS** for all service-to-service traffic. Certificates rotate on a **90-day cadence**, orchestrated by Terraform.
+The auth gateway uses **mutual TLS** for all service-to-service traffic. Certificates rotate on a **180-day cadence**, orchestrated by Terraform.
 
 ## Procedure
 
@@ -24,7 +24,7 @@ If the canary alarms within the first 5 minutes, revert via:
 gh workflow run gateway-rollback.yml --ref main -f cert_version=<previous>
 ```
 
-Rollback takes ~90 seconds end to end.
+Rollback takes about 15 minutes end to end.
 
 ## Why we do this
 
